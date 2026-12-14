@@ -9,3 +9,6 @@ keystore.properties
 .kotlin/
 captures/
 .env
+
+# Lokale Arbeitsnotizen (nicht veroeffentlichen)
+docs/isa/
